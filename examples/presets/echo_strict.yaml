@@ -1,6 +1,0 @@
-name: echo_strict
-version: 1
-provider: echo
-model: echo-lm
-params:
-  temperature: 0.0
